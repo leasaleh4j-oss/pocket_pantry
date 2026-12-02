@@ -1,8 +1,8 @@
-# PocketPantry
+﻿# PocketPantry
 
 GIN528 Mobile Programming – Final Exam Part 1 (take-home), Fall 2026/2027.
 
-- **Name:** _YOUR NAME HERE_
+- **Name:** Lea Saleh
 - **Student ID:** 202400343
 
 PocketPantry lets you record the food you have at home and shows what expires soon, so you use it in time.
@@ -94,12 +94,12 @@ Tests in `test/widget_test.dart`: the empty list message and title count, and sa
 
 | List | Add / Edit form | Detail | Delete dialog |
 |---|---|---|---|
-| ![List](screenshots/list.png) | ![Form](screenshots/form.png) | ![Detail](screenshots/detail.png) | ![Delete](screenshots/delete.png) |
+| ![List](screenshots/list.jpg) | ![Form](screenshots/form.jpg) | ![Detail](screenshots/detail.jpg) | ![Delete](screenshots/delete.jpg) |
 
 ## Links
 
 - Screen recording: _ADD LINK_
-- APK: _ADD LINK_
+- APK: https://drive.google.com/file/d/1Yyb2qnlxg0ushjEvOGAUas1t5Ggb3gTu/view?usp=sharing
 
 ## One thing I would improve
 
