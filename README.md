@@ -98,7 +98,7 @@ Tests in `test/widget_test.dart`: the empty list message and title count, and sa
 
 ## Links
 
-- Screen recording: _ADD LINK_
+- Screen recording: https://drive.google.com/file/d/1rqpX6mnR-uJ8dG0FueNiS2GVugVvxVI3/view?usp=sharing
 - APK: https://drive.google.com/file/d/1Yyb2qnlxg0ushjEvOGAUas1t5Ggb3gTu/view?usp=sharing
 
 ## One thing I would improve
