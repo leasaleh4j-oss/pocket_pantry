@@ -104,3 +104,5 @@ Tests in `test/widget_test.dart`: the empty list message and title count, and sa
 ## One thing I would improve
 
 Add **expiry reminders**: a local notification the morning an item becomes *Soon*, so the user does not have to open the app to see what to eat first. I would also add a camera barcode scanner instead of typing the barcode.
+
+Last checked: 3 December 2026
